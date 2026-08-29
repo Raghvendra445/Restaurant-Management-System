@@ -1,0 +1,34 @@
+[
+    {
+        "TableNo": 3,
+        "CustomerName": "Shradha",
+        "CustomerNumber": 9384934,
+        "Date": "25/08/2026",
+        "StartTime": "4:15 pm",
+        "EndTime": "05:15 PM"
+    },
+    {
+        "TableNo": 3,
+        "CustomerName": "Rahul",
+        "CustomerNumber": 39849384,
+        "Date": "25/08/2026",
+        "StartTime": "4:15 pm",
+        "EndTime": "05:15 PM"
+    },
+    {
+        "TableNo": 2,
+        "CustomerName": "Harshita",
+        "CustomerNumber": 938493849,
+        "Date": "25/08/2026",
+        "StartTime": "04:15 PM",
+        "EndTime": "05:15 PM"
+    },
+    {
+        "TableNo": 1,
+        "CustomerName": "rohit",
+        "CustomerNumber": 9090909090,
+        "Date": "26/08/2026",
+        "StartTime": "11:00 AM",
+        "EndTime": "12:00 PM"
+    }
+]

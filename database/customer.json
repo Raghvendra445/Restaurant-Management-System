@@ -1,0 +1,159 @@
+[
+    {
+        "Customer_id": "998Zx",
+        "Customer_name": "radha",
+        "Customer_bill": 0,
+        "Customer_order": [],
+        "Order_time": "23/08/2026 16:01:01"
+    },
+    {
+        "Customer_id": "opFiz",
+        "Customer_name": "karan",
+        "Customer_bill": 240,
+        "Customer_order": [
+            {
+                "c_order": "Lassi",
+                "quantity": 2,
+                "Item Price": 80,
+                "Total": 160
+            },
+            {
+                "c_order": "Chaach",
+                "quantity": 2,
+                "Item Price": 40,
+                "Total": 80
+            }
+        ],
+        "Order_time": "23/08/2026 16:02:16"
+    },
+    {
+        "Customer_id": "yeLty",
+        "Customer_name": "Jenny",
+        "Customer_bill": 1810,
+        "Customer_order": [
+            {
+                "c_order": "Kesar Milk",
+                "quantity": 3,
+                "Item Price": 150,
+                "Total": 450
+            },
+            {
+                "c_order": "Fruit Cream",
+                "quantity": 17,
+                "Item Price": 80,
+                "Total": 1360
+            }
+        ],
+        "Order_time": "23/08/2026 18:58:56"
+    },
+    {
+        "Customer_id": "KKdv8",
+        "Customer_name": "raju",
+        "Customer_bill": 800,
+        "Customer_order": [
+            {
+                "c_order": "Fruit Cream",
+                "quantity": 10,
+                "Item Price": 80,
+                "Total": 800
+            }
+        ],
+        "Order_time": "25/08/2026 12:22:27"
+    },
+    {
+        "Customer_id": "HxtcC",
+        "Customer_name": "Shakshi",
+        "Customer_bill": 160,
+        "Customer_order": [
+            {
+                "c_order": "Lassi",
+                "quantity": 2,
+                "Item Price": 80,
+                "Total": 160
+            }
+        ],
+        "Order_time": "25/08/2026 15:00:16"
+    },
+    {
+        "Customer_id": "m9lhI",
+        "Customer_name": "kajal",
+        "Customer_bill": 180,
+        "Customer_order": [
+            {
+                "c_order": "Butter Milk",
+                "quantity": 2,
+                "Item Price": 40,
+                "Total": 80
+            },
+            {
+                "c_order": "Shri Khand",
+                "quantity": 2,
+                "Item Price": 50,
+                "Total": 100
+            }
+        ],
+        "Order_time": "25/08/2026 15:02:04"
+    },
+    {
+        "Customer_id": "rOAQK",
+        "Customer_name": "Arvind",
+        "Customer_bill": 0,
+        "Customer_order": [],
+        "Order_time": "25/08/2026 15:22:13"
+    },
+    {
+        "Customer_id": "b4sTQ",
+        "Customer_name": "2",
+        "Customer_bill": 0,
+        "Customer_order": [],
+        "Order_time": "25/08/2026 15:25:44"
+    },
+    {
+        "Customer_id": "QefFR",
+        "Customer_name": "Avantika",
+        "Customer_bill": 260,
+        "Customer_order": [
+            {
+                "c_order": "Ice Cream",
+                "quantity": 2,
+                "Item Price": 50,
+                "Total": 100
+            },
+            {
+                "c_order": "Butter Milk",
+                "quantity": 4,
+                "Item Price": 40,
+                "Total": 160
+            }
+        ],
+        "Order_time": "25/08/2026 15:49:49"
+    },
+    {
+        "Customer_id": "f0Zkj",
+        "Customer_name": "Aishwarya",
+        "Customer_bill": 100,
+        "Customer_order": [
+            {
+                "c_order": "Ice Cream",
+                "quantity": 2,
+                "Item Price": 50,
+                "Total": 100
+            }
+        ],
+        "Order_time": "25/08/2026 15:52:39"
+    },
+    {
+        "Customer_id": "Ogmpj",
+        "Customer_name": "1",
+        "Customer_bill": 6000,
+        "Customer_order": [
+            {
+                "c_order": "Kesar Milk",
+                "quantity": 40,
+                "Item Price": 150,
+                "Total": 6000
+            }
+        ],
+        "Order_time": "26/08/2026 10:21:17"
+    }
+]

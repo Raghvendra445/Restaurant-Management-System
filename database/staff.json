@@ -1,0 +1,56 @@
+[
+    {
+        "Name": "sona",
+        "Age": 20,
+        "Contact": 91999398938,
+        "Username": "sona",
+        "Password": "sona",
+        "JoinDate": "23/August/2026 12:50:40 PM Sunday",
+        "status": "Inactive",
+        "leave": "None",
+        "leave_days": 2
+    },
+    {
+        "Name": "Priyanka",
+        "Age": 22,
+        "Contact": 93849839,
+        "Username": "priyanka",
+        "Password": "priyanka",
+        "JoinDate": "23/August/2026 13:20:23 PM Sunday",
+        "status": "Inactive",
+        "leave": "Approved",
+        "leave_days": 1
+    },
+    {
+        "Name": "Anjali",
+        "Age": 23,
+        "Contact": 93849839,
+        "Username": "anjali",
+        "Password": "anjali",
+        "JoinDate": "23/August/2026 13:23:00 PM Sunday",
+        "status": "Active",
+        "leave": "None",
+        "leave_days": 1
+    },
+    {
+        "Name": "Nisha ",
+        "Age": 19,
+        "Contact": 9893829932,
+        "Username": "nisha",
+        "Password": "nisha",
+        "JoinDate": "23/August/2026 18:58:56 PM Sunday",
+        "status": "Active",
+        "leave": "None"
+    },
+    {
+        "Name": "raj",
+        "Age": 21,
+        "Contact": 2323232323,
+        "Username": "raj",
+        "Password": "raj@123",
+        "JoinDate": "25/August/2026 12:22:27 PM Tuesday",
+        "status": "Inactive",
+        "leave": "Approved",
+        "leave_days": 5
+    }
+]

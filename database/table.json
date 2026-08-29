@@ -1,0 +1,42 @@
+[
+    {
+        "TableNo": 1,
+        "status": "Active"
+    },
+    {
+        "TableNo": 2,
+        "status": "Active"
+    },
+    {
+        "TableNo": 3,
+        "status": "Active"
+    },
+    {
+        "TableNo": 4,
+        "status": "Active"
+    },
+    {
+        "TableNo": 5,
+        "status": "Active"
+    },
+    {
+        "TableNo": 6,
+        "status": "Active"
+    },
+    {
+        "TableNo": 7,
+        "status": "Active"
+    },
+    {
+        "TableNo": 8,
+        "status": "Inactive"
+    },
+    {
+        "TableNo": 9,
+        "status": "Active"
+    },
+    {
+        "TableNo": 10,
+        "status": "Active"
+    }
+]

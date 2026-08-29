@@ -1,0 +1,62 @@
+[
+    {
+        "category": "Hot",
+        "item_name": "Hot Chocolate",
+        "item_price": 150
+    },
+    {
+        "category": "Hot",
+        "item_name": "Coffee",
+        "item_price": 80
+    },
+    {
+        "category": "Dairy",
+        "item_name": "Kesar Milk",
+        "item_price": 150
+    },
+    {
+        "category": "Dairy",
+        "item_name": "Butter Milk",
+        "item_price": 40
+    },
+    {
+        "category": "Dairy",
+        "item_name": "Shri Khand",
+        "item_price": 50
+    },
+    {
+        "category": "Dairy",
+        "item_name": "Lassi",
+        "item_price": 80
+    },
+    {
+        "category": "Hot",
+        "item_name": "Tea",
+        "item_price": 20
+    },
+    {
+        "category": "Cold",
+        "item_name": "Cold Coffee",
+        "item_price": 120
+    },
+    {
+        "category": "Cold",
+        "item_name": "Fruit Cream",
+        "item_price": 80
+    },
+    {
+        "category": "Cold",
+        "item_name": "Ice Cream",
+        "item_price": 50
+    },
+    {
+        "category": "Dairy",
+        "item_name": "Cake",
+        "item_price": 300
+    },
+    {
+        "category": "Cold",
+        "item_name": "Thumbs up",
+        "item_price": 40
+    }
+]
